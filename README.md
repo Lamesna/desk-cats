@@ -8,6 +8,10 @@ Clicks pass straight through the cats, so you keep working as usual. You can fee
 
 The cats are pixel art: small sprites with crisp edges that sit, walk, gallop, climb window sides, sleep and hiss.
 
+## Why Kotiki
+
+Kotiki is an independent personal project. Long hours of studying and working at a computer can feel tiring and lonely, and cheerful little friends on the screen lift the mood. The cats are meant to help people feel better during study and work: they make you smile, give you a short break and keep you company.
+
 📣 **Follow the news here:** [t.me/kotiki_mestosa](https://t.me/kotiki_mestosa)
 
 ![Pixel cats in all 18 coats](docs/pixel-coats.png)
